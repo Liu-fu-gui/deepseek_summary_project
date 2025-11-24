@@ -1,0 +1,13 @@
+#  C:/Users/Administrator/AppData/Local/Programs/Python/Python312/python.exe -m pip install -r requirements.txt     
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torchvision==0.17.0
+torchaudio==2.2.0
+flask==3.1.2
+numpy==1.26.4
+openai-whisper==20231117
+pymupdf==1.24.10
+requests==2.32.2
+PyPDF2==3.0.1
+moviepy==1.0.3
+pypdf==6.1.3
+redis
